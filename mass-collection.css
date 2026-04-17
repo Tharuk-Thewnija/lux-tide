@@ -1,0 +1,46 @@
+/* ── MASS COLLECTION GRID ─────────────────────────────────────────────── */
+
+/* Tab buttons */
+.mc-tab {
+    color: #888;
+    border: 1px solid transparent;
+    background: transparent;
+    cursor: pointer;
+}
+.mc-tab:hover {
+    color: #C5A059;
+}
+.mc-tab.active {
+    color: #C5A059;
+    border-color: #C5A059;
+}
+
+/* Cards */
+.mc-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.mc-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Sale badge */
+.mc-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #b91c1c;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 3px 8px;
+    text-transform: uppercase;
+    z-index: 10;
+}
+
+/* Mobile: tighten grid gap */
+@media (max-width: 480px) {
+    #mc-grid { gap: 8px; }
+    .mc-card .p-4 { padding: 10px; }
+}
